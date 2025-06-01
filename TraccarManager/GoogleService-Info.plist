@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>API_KEY</key>
+	<string>AIzaSyC79OtdSML98Y0VPTb2nr195I2vMjrm6qo</string>
+	<key>GCM_SENDER_ID</key>
+	<string>478110604968</string>
+	<key>PLIST_VERSION</key>
+	<string>1</string>
+	<key>BUNDLE_ID</key>
+	<string>com.gorillasoft.adonai</string>
+	<key>PROJECT_ID</key>
+	<string>app-adonai2-gps</string>
+	<key>STORAGE_BUCKET</key>
+	<string>app-adonai2-gps.firebasestorage.app</string>
+	<key>IS_ADS_ENABLED</key>
+	<false></false>
+	<key>IS_ANALYTICS_ENABLED</key>
+	<false></false>
+	<key>IS_APPINVITE_ENABLED</key>
+	<true></true>
+	<key>IS_GCM_ENABLED</key>
+	<true></true>
+	<key>IS_SIGNIN_ENABLED</key>
+	<true></true>
+	<key>GOOGLE_APP_ID</key>
+	<string>1:478110604968:ios:16d4f4f0d74b11904e6c9d</string>
+</dict>
+</plist>
