@@ -3,17 +3,17 @@
 <plist version="1.0">
 <dict>
 	<key>API_KEY</key>
-	<string>AIzaSyC79OtdSML98Y0VPTb2nr195I2vMjrm6qo</string>
+	<string>AIzaSyDJUWNMy2XZBGopIOehBrKiFY7wYV-5mRU</string>
 	<key>GCM_SENDER_ID</key>
-	<string>478110604968</string>
+	<string>298278554609</string>
 	<key>PLIST_VERSION</key>
 	<string>1</string>
 	<key>BUNDLE_ID</key>
-	<string>com.gorillasoft.adonai</string>
+	<string>com.gorillasoft.anjos</string>
 	<key>PROJECT_ID</key>
-	<string>app-adonai2-gps</string>
+	<string>app-traccar-anjos-2025</string>
 	<key>STORAGE_BUCKET</key>
-	<string>app-adonai2-gps.firebasestorage.app</string>
+	<string>app-traccar-anjos-2025.firebasestorage.app</string>
 	<key>IS_ADS_ENABLED</key>
 	<false></false>
 	<key>IS_ANALYTICS_ENABLED</key>
@@ -25,6 +25,6 @@
 	<key>IS_SIGNIN_ENABLED</key>
 	<true></true>
 	<key>GOOGLE_APP_ID</key>
-	<string>1:478110604968:ios:16d4f4f0d74b11904e6c9d</string>
+	<string>1:298278554609:ios:8955c0c4644704e54b5250</string>
 </dict>
 </plist>
